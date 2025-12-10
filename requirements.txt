@@ -1,0 +1,13 @@
+Flask>=3.0.0
+Werkzeug>=3.0.0
+Pillow>=10.0.0
+pytesseract>=0.3.10
+opencv-python>=4.8.0.74
+numpy>=1.26.0
+
+# Optional backends (install only if you choose these engines)
+# easyocr>=1.7.1
+# paddlepaddle>=2.6.0       # CPU-only; for GPU use appropriate paddlepaddle-gpu build
+# paddleocr>=2.7.0
+
+
